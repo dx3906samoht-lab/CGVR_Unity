@@ -1,0 +1,74 @@
+{
+  "generated_by": "Docs/_tools/build_bust_assets.py",
+  "generated_on": "2026-12-23",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "normalization": "height=1.0 m, base y=0, footprint centred on x/z, facing -Z; Unity scales prefab 1.45x",
+  "assets": {
+    "HorseBust": {
+      "title": "Horse Head",
+      "creator": "Tina",
+      "platform": "Poly Haven",
+      "page": "https://polyhaven.com/a/horse_head",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/horse_head/horse_head_2k.gltf",
+      "license": "CC0 1.0",
+      "attribution_required": false,
+      "source": "AssetCandidates\\Busts\\PolyHaven\\horse_head\\horse_head_2k.gltf",
+      "source_sha256": "13b4381aed198ef84ea4574fa1214e02a2d1c9e2f2f3edfac6f42d7a96aa4ecb",
+      "bake_scale": 2.3884725693986057,
+      "faces": 12068,
+      "verts": 6902,
+      "bounds_min": [
+        -0.2567,
+        0.0,
+        -0.399
+      ],
+      "bounds_max": [
+        0.2567,
+        1.0,
+        0.399
+      ],
+      "textures": {
+        "BaseColor": [
+          2048,
+          2048
+        ],
+        "Normal": true,
+        "MetallicSmooth": true
+      }
+    },
+    "RamBust": {
+      "title": "Ram with Curled Horns (cropped to bust)",
+      "creator": "Mint (AI-generated, CC0)",
+      "platform": "Mint",
+      "page": "https://mint.gg/free-3d-models/ram-curled-horns",
+      "download": "https://mint.gg/free-3d-models/download/ram-curled-horns.glb",
+      "license": "CC0 1.0",
+      "attribution_required": false,
+      "note": "Derived work: full-body ram clipped to head/horns/neck/chest (native z>=0.36, y>=-0.24), then scaled to 1.0 m tall, footprint centred, base at y=0.",
+      "source": "AssetCandidates\\Busts\\Mint\\models\\ram-curled-horns.glb",
+      "source_sha256": "c08c9bb9b8029454475652481842fd7444fb07bcb523be55d9012859a39b3b8d",
+      "bake_scale": 0.8623271352994872,
+      "faces": 7094,
+      "verts": 5327,
+      "bounds_min": [
+        -0.4292,
+        0.0,
+        -0.2236
+      ],
+      "bounds_max": [
+        0.4292,
+        1.0,
+        0.2236
+      ],
+      "textures": {
+        "BaseColor": [
+          2048,
+          2048
+        ],
+        "Normal": true,
+        "MetallicSmooth": true
+      }
+    }
+  }
+}
