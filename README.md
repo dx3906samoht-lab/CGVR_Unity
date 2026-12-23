@@ -1,6 +1,6 @@
 
 
-## ▶ 怎么打开游戏
+##  怎么打开游戏
 
 **双击运行 [`Game/HanoiMvp.exe`](Game/HanoiMvp.exe)** 即可开玩。
 
