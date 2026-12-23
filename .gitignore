@@ -1,0 +1,28 @@
+# Unity generated / cache
+/Library/
+/Temp/
+/Obj/
+/Logs/
+/UserSettings/
+/MemoryCaptures/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.pidb
+*.booproj
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.apk
+*.aab
+*.unitypackage
+
+# Non-game working files (asset candidates, agent data, intermediate docs)
+/.workbuddy/
+/*.miora
+/AssetCandidates/
+/Docs/
+/output/
+/Builds/

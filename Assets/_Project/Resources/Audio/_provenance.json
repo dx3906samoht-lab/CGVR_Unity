@@ -1,0 +1,69 @@
+{
+  "generated_by": "manual curation (audio) for 岁序金轮：汉诺塔夺宝",
+  "generated_on": "2026-12-23",
+  "license": "see per-asset 'license'",
+  "assets": {
+    "BGM_tense.mp3": {
+      "role": "解谜主循环背景音乐（紧张氛围）",
+      "title": "Garg Oilers",
+      "creator": "iamoneabe",
+      "platform": "OpenGameArt",
+      "page": "https://opengameart.org/content/garg-oilers",
+      "download": "https://opengameart.org/sites/default/files/gargoilers.mp3",
+      "license": "CC0 1.0 Universal",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution_required": false,
+      "source": "AssetCandidates\\OpenGameArt\\GargOilers_iamoneabe\\gargoilers.mp3",
+      "source_sha256": "ff232c01a27a618967dda161018ab075f31f3c33c6ac86191208e18665f709a9",
+      "format": "MP3 (VBR ~266 kbps)",
+      "duration_sec": 52.3,
+      "tags": "suspense, horror, loop, ambient",
+      "note": "作者标注为 horror/suspense 大气循环，CC0 无需署名；52 秒适合无缝循环。用于解谜阶段塑造紧张感。"
+    },
+    "BGM_tense_alt.ogg": {
+      "role": "紧张氛围 BGM 备选",
+      "title": "Insistent: background loop",
+      "creator": "yd",
+      "platform": "OpenGameArt",
+      "page": "https://opengameart.org/content/insistent-background-loop",
+      "download": "https://opengameart.org/sites/default/files/Insistent.ogg",
+      "license": "CC0 1.0 Universal",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution_required": false,
+      "source": "AssetCandidates\\OpenGameArt\\InsistentLoop_yd\\Insistent.ogg",
+      "source_sha256": "c5e0eccb09379301c56e95c6b6586e842be0ef363938b8d1062518280da99cfb",
+      "format": "OGG Vorbis (44.1 kHz)",
+      "duration_sec": 128.7,
+      "tags": "dark, horror, fear, panic, sneak, loop",
+      "note": "CC0；标签含 dark/fear/panic/sneaky/dangerous，比主选更压抑。备选。"
+    },
+    "sfx_ring_pick.ogg": {
+      "role": "提起齿环时的“哒”声",
+      "title": "metalClick (RPG Audio)",
+      "creator": "Kenney",
+      "platform": "Kenney",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "download": "https://kenney.nl/assets/rpg-audio",
+      "license": "CC0 1.0 Universal",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution_required": false,
+      "source": "AssetCandidates\\Kenney\\rpg-audio\\Audio\\metalClick.ogg",
+      "format": "OGG Vorbis",
+      "note": "金属短促“咔哒”，用于拿起齿环瞬间。"
+    },
+    "sfx_ring_place.ogg": {
+      "role": "放置齿环落座时的“咔”声",
+      "title": "impactMetal_medium_000 (Impact Sounds)",
+      "creator": "Kenney",
+      "platform": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://kenney.nl/assets/impact-sounds",
+      "license": "CC0 1.0 Universal",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution_required": false,
+      "source": "AssetCandidates\\Kenney\\impact-sounds\\Audio\\impactMetal_medium_000.ogg",
+      "format": "OGG Vorbis",
+      "note": "中等金属撞击，用于齿环落座。"
+    }
+  }
+}
